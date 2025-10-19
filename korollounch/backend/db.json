@@ -1,0 +1,8 @@
+{
+  "menu": [
+    { "id": "m-1", "name": "Гречка", "price": 60, "available": true },
+    { "id": "m-2", "name": "Макароны", "price": 55, "available": true },
+    { "id": "m-3", "name": "Котлета куриная", "price": 90, "available": true },
+    { "id": "m-4", "name": "Суп борщ", "price": 80, "available": true }
+  ]
+}

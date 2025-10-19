@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #F0F0F0;
+  margin: 0;
+  padding: 0;
+  color: #262626;
+}
+
+header {
+  background: #820000;
+  color: white;
+  padding: 10px 20px;
+}
+
+section {
+  margin: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+}
+
+#menu-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.menu-item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+button {
+  background: #820000;
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+button:hover {
+  background: #a00000;
+}
+
+#cart-items {
+  margin-bottom: 10px;
+}
